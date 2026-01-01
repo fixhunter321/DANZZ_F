@@ -1,0 +1,189 @@
+Wajib banget.
+
+Nama lengkap
+
+Umur
+
+Alamat (kota aja cukup)
+
+Kontak (email / nomor WA opsional)
+
+Sekolah & kelas
+
+✅ 2. Tentang Saya (Profile Summary)
+
+Ini yang pendek aja, 2–3 kalimat:
+
+Lo itu siapa
+
+Lo jago/interest apa
+
+Hal positif tentang cara kerja/kepribadian
+
+Contoh:
+“Aku siswa MTs yang suka coding, desain web, dan bikin proyek kecil. Cepet belajar hal baru dan suka nyoba ide random yang jadi sesuatu.”
+
+✅ 3. Skill (Keahlian)
+
+Bisa dipisah:
+
+Technical Skills
+(HTML, CSS, JavaScript basic, Kodular, editing, dll)
+
+Soft Skills
+(kerjasama, problem solving, kreatif, manajemen waktu)
+
+✅ 4. Pengalaman / Project
+
+Walaupun umur 13, tetep bisa masuk:
+
+Pernah bikin website
+
+Bikin aplikasi di Kodular
+
+Bikin sistem absensi
+
+Proyek sekolah
+
+Desain poster / logo
+
+Mini project coding
+
+Format:
+Nama Project – Tahun – Tools – Penjelasan singkat
+
+✅ 5. Pendidikan (Education)
+
+Nama sekolah
+
+Tahun
+
+Jurusan kalau ada (MTs berarti umum)
+
+✅ 6. Sertifikat (optional)
+
+Kalau punya:
+
+Coding
+
+Web dev
+
+Desain
+
+Lomba apapun
+
+Kalau belum punya, skip aja.
+
+✅ 7. Hobi / Interest
+
+Bikin CV lebih manusiawi:
+
+Coding
+
+Main bola
+
+Ngedit
+
+Ngulik AI
+
+Bikin UI/UX
+
+🟦 BONUS (opsional tapi keren)
+
+Bahasa yang dikuasai (Indonesia, Inggris basic)
+
+Portofolio link (kalau punya GitHub, Netlify, dll)
+
+
+
+
+
+body{
+  background:#0f172a;
+  font-family:Arial;
+}
+
+.cv{
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  color: #111;
+}
+
+/* LEFT */
+.left{
+  background:#020617;
+  color:white;
+  padding:20px;
+}
+
+.foto{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:15px;
+}
+
+/* RIGHT */
+.right{
+  padding:30px;
+}
+
+.right h1{
+  font-size:32px;
+  margin-bottom:5px;
+}
+
+.right h2{
+  color:#2563eb;
+  margin-bottom:20px;
+}
+
+section{
+  margin-bottom:20px;
+}
+
+section h3{
+  border-bottom:2px solid #2563eb;
+  margin-bottom:8px;
+}
+
+
+HTML{
+    <div class="cv">
+  <aside class="left">
+    <img src="foto.jpg" class="foto">
+    <h3>INFO</h3>
+    <p>Umur, Domisili</p>
+
+    <h3>SKILL</h3>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JS</li>
+    </ul>
+  </aside>
+
+  <main class="right">
+    <h1>DANISH ATHA</h1>
+    <h2>Web Developer</h2>
+
+    <section>
+      <h3>Profile</h3>
+      <p>Pelajar yang tertarik di web & teknologi.</p>
+    </section>
+
+    <section>
+      <h3>Experience</h3>
+      <p>Landing page, UI web, project pribadi.</p>
+    </section>
+
+    <section>
+      <h3>Education</h3>
+      <p>SMP – 2023–sekarang</p>
+    </section>
+  </main>
+</div>
+
+}

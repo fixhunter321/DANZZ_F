@@ -1,0 +1,267 @@
+
+
+body{
+  background: linear-gradient(to left, rgb(7, 7, 139), black);
+}
+
+.cv{
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  width: fit-content;
+  margin: 3px ;
+  margin-left: 11px;
+  background: linear-gradient(to right, rgb(0, 0, 0), rgb(57, 3, 105));
+  color: rgb(231, 247, 239);
+  font-size: 22px;
+  padding: 3px;
+  border: 1px solid rgb(117, 7, 219);
+  animation: fadeup 4s ease forwards;
+  transform: translateY(22px);
+  border-radius: 12px;
+  padding-left: 10px;
+  box-shadow: 0 0 12PX blue, 0 0 19PX rgb(82, 13, 122)
+}
+@keyframes fadeup{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+.left{
+
+  color:rgb(84, 118, 230);
+  padding:20px;
+}
+.about{
+  width: fit-content;
+  height: fit-content;
+  padding-top: 9px;
+  margin: 2px;
+  border: 2px solid rgb(5, 78, 189);
+  border-radius: 12px;
+  padding-left: 11px;
+  padding-right: 8px;
+  padding-bottom: 7px;
+  margin-top: 10px;
+  font-size: 18px;
+  color: rgb(236, 219, 196);
+  text-align: justify;
+  margin-top: 3px;
+}
+
+.foto{
+  width: 200px;
+  height: 200px;
+  box-shadow: 0 0 14px rgb(118, 231, 143);
+  border-radius: 50%;
+  margin-top: 5px;
+}
+.frontend{
+  font-size: 37px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(189, 66, 214);
+  padding: 3px; 
+}
+.right{
+  padding: 20px;
+  margin-top: 20px;
+}
+.left h1{
+  font-size:32px;
+  margin-bottom:5px;
+}
+
+.left h2{
+  color:#2563eb;
+  margin-bottom:20px;
+}
+
+section{
+  margin-bottom:20px;
+}
+
+section h3{
+  border-bottom:2px solid #2563eb;
+  margin-bottom:8px;
+}
+.name{
+  font-size: 32px;
+  color: aqua;
+  font-family: 'Times New Roman', Times, serif;
+  animation: slideFadeLeft 14s ease-in-out infinite;
+}
+@keyframes slideFadeLeft{
+  0%{
+    opacity: 0;
+    transform: translateX(-25px); /* dari kiri */
+  }
+  30%{
+    opacity: 1;
+    transform: translateX(0);
+  }
+  70%{
+    opacity: 1;
+    transform: translateX(0);
+  }
+  100%{
+    opacity: 0;
+    transform: translateX(325px); /* ke kanan */
+  }
+}
+
+.software{
+  font-size: 28px;
+  color: rgb(189, 66, 214);
+}
+.headskills{
+  font-size: 26px;
+  margin-top: 2px;
+  color: bisque;
+  
+}
+.AAbout1{
+  font-size: 28px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: rgb(48, 64, 138);
+
+}
+
+.frontend,
+.software{
+  opacity: 0;
+  animation: slideFadeRight 10s ease-in-out infinite;
+}
+
+
+
+@keyframes slideFadeRight{
+  0%{
+    opacity: 0;
+    transform: translateX(30px); /* dari kanan */
+    
+  }
+  30%{
+    opacity: 1;
+    transform: translateX(0);
+  }
+  70%{
+    opacity: 1;
+    transform: translateX(0);
+  }
+  100%{
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+}
+
+.row{
+  width: fit-content;
+  height: fit-content;
+  margin-top: 10px;
+  padding: 4px;
+  border: 0px solid rgb(84, 207, 84);
+  box-shadow: 0 0 7px rgb(126, 49, 204);
+  border-radius: 14px;
+  display: flex;
+  gap: 22px;
+  transition: 0.5s ease;
+  transform-origin: center;
+  margin-top: 17px;
+}
+.con{
+  min-width: 170px;
+}
+
+.sertifikat{
+  width: 260px;
+  height: 190px;
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 8px;
+  animation: fadeIn 1s ease-in;
+  box-shadow: -6px 5px 5px blueviolet;
+  transition: 0.2s ease;
+  margin: 4px;
+  transform-origin: center;
+  margin-left: 0px;
+  margin-left: 10px;
+}
+.sertifikat:hover{
+  cursor: pointer;
+  transform: scale(1.02);
+  box-shadow: 0 0 10px rgb(50, 95, 243);
+}
+.ss{
+  padding: 10px;
+  margin: 0px;
+  margin-top: 20px;
+  justify-content: flex-start;
+}
+
+.instagram{
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.instagram-btn:hover{
+  transform: scale(1.03);
+  box-shadow: 0 0 10px rgb(231, 87, 231);
+}
+
+.number{
+  padding: 12px;
+  display: flex;
+  margin-top: 18px;
+  width: fit-content;
+  height: fit-content;
+  border: 2px solid rgb(72, 199, 83);
+  border-radius: 14px;
+  margin-left: 150px;
+  animation: beatglow 1.5s ease-in-out infinite;
+}
+@keyframes beatglow{
+  0%{
+    transform: scale(1); 
+  }
+  30%{
+    transform: scale(1.02);
+    box-shadow: 0 0 9px blue ;
+  }
+  60%{
+    transform: scale(1);
+    box-shadow: 0 0 14px blueviolet;
+  }
+  100%{
+    transform: scale(1);
+  }
+}
+
+
+.instagram-btn{
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: 0.2s ease;
+  margin: 20px;
+}
+h4{
+  color: rgb(167, 240, 212);
+  font-size: 30px;
+  margin-right: 5px;
+  margin-bottom: 7px;
+  margin-left: 10px;
+  margin-top: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.v12{
+  color: rgb(41, 41, 255);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+}
